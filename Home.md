@@ -1,1 +1,1 @@
-Welcome to the globallives wiki!
+Request access to https://docs.google.com/document/d/17rmW2ZWxQubBBklUXr-X4XA8tjcjJLe0FQNIVy2vLWE/edit#
