@@ -5,8 +5,6 @@ These are some suggestions to help you get started smoothly!
 https://docs.google.com/document/d/17rmW2ZWxQubBBklUXr-X4XA8tjcjJLe0FQNIVy2vLWE/edit#
 - Review the changelog
 - Identify wants and communicate them
-- Review MD (Mark Down) Cheatsheet for GitHub
-https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
 **Needs For Web Developers**  
 You’ll need:
