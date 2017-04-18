@@ -1,6 +1,5 @@
 - Homepage template file in theme: wp-content/themes/glp/front-page.php
-- Admin sidebar icons: wp-content/themes/glp/inc/type-....php 'menu_icon' => 'dashicons-...',
-- https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+- Admin sidebar icons: wp-content/themes/glp/inc/type-....php 'menu_icon' => 'dashicons-...'
 - https://github.com/GlobalLives  
   
 **WordPress**
