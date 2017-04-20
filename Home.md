@@ -9,7 +9,7 @@ https://docs.google.com/document/d/17rmW2ZWxQubBBklUXr-X4XA8tjcjJLe0FQNIVy2vLWE/
 **Needs For Web Developers**  
 You’ll need:
 - The Git Repository Access
-- A localhost or server
+- A localhost development server: **please note that staging is your *LAST* check, not a development server**
 - Wordpress site access
 - A GlobalLives.org Email
 - Google Analytics Access for UA-2159509-3
