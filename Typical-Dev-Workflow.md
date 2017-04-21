@@ -9,6 +9,7 @@
 - Make a pull request
 - Push Git repo to GitHub
 
-***Admins***
-- *Upload Git repo to WPEngine staging*
-- *Push from staging to LIVE (no tables)*
+_**Admins**_
+_Best Updated from 1500 PST to 2000 PST_
+- _Upload Git repo to WPEngine staging_
+- _Push from staging to LIVE (no tables)_
