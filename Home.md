@@ -2,7 +2,7 @@
 These are some suggestions to help you get started smoothly!
 
 - Request access to the meeting notes/master document:  
-https://docs.google.com/document/d/17rmW2ZWxQubBBklUXr-X4XA8tjcjJLe0FQNIVy2vLWE/edit#
+    - https://docs.google.com/document/d/17rmW2ZWxQubBBklUXr-X4XA8tjcjJLe0FQNIVy2vLWE/edit#
 - Review the changelog
 - Identify wants and communicate them
 
