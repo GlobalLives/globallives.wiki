@@ -22,3 +22,19 @@ We use
 - Git  
 
 *App Recommendations: Mac, Sublime Text, MAMP, GitHub App, Filezilla*
+
+## Git Command line (mac)
+
+1. Install homebrew -
+
+        /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+    - <https://brew.sh/>
+2. Install Git-LFS -
+
+        brew install git-lfs
+
+    - <https://git-lfs.github.com/>
+3. Proceed to use git -
+
+    - <http://rogerdudler.github.io/git-guide>
