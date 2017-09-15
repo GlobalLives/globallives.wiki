@@ -10,8 +10,8 @@ Gravity Forms Partial Entries *
 Kebo - Twitter Feed  
 Quick Page/Post Redirect Plugin  
 Regenerate Thumbnails  
-Search & Replace  
-Simple Google Content Experiments  
+Search & Replace
+Simple History
 Social Login  
 Stop Spammers  
 The Events Calendar *  
