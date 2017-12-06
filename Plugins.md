@@ -1,9 +1,10 @@
 Note from Ben on 20170912: each plugin added is a potential time sink, but some are worth it! I removed all the plugins from the repo because they were throwing errors that weren't there. Here's a list of the plugins we use:
 
+Admin Columns (optional)
 Advanced Custom Fields (ACF) *  
 Advanced Custom Fields: Repeater Field *  
 Akismet Anti-Spam  
-Google Analytics  
+Capability Manager Enhanced
 Google Language Translator  
 Gravity Forms *  
 Gravity Forms Partial Entries *  
@@ -14,10 +15,15 @@ Search & Replace
 Simple History
 Social Login  
 Stop Spammers  
-The Events Calendar *  
-When Last Login  
-WP Smush  
-WP Statistics  
+The Events Calendar *
+User Role Editor
+When Last Login
+WordPress Importer
+WP Dashboard Notes
+WP Smush
+WPML Multilingual CMS
+WPML String Translation
+WPML Translation Management 
 Yoast SEO  
 
 * needed for site to run
