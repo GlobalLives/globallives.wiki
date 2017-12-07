@@ -1,4 +1,4 @@
-Note from Ben on 20170912: each plugin added is a potential time sink, but some are worth it! I removed all the plugins from the repo because they were throwing errors that weren't there. Here's a list of the plugins we use:
+Note from Ben on 20170912: each plugin added is a potential time sink, but some are worth it! I removed the plugins from the repo that were throwing errors and weren't active. Here's a list of the plugins we use:
 
 - Admin Columns (optional)
 - Advanced Custom Fields (ACF) *  
@@ -9,6 +9,7 @@ Note from Ben on 20170912: each plugin added is a potential time sink, but some 
 - Gravity Forms *  
 - Gravity Forms Partial Entries *  
 - Kebo
+- Post Types Order
 - Quick Page/Post Redirect Plugin  
 - Regenerate Thumbnails  
 - Search & Replace
