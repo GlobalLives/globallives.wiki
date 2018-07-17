@@ -1,5 +1,6 @@
 Note from Ben on 20170912: each plugin added is a potential time sink, but some are worth it! I removed the plugins from the repo that were throwing errors and weren't active. Here's a list of the plugins we use:
 
+- ACF Content Analysis for Yoast SEO
 - Admin Columns (optional)
 - Advanced Custom Fields (ACF) *  
 - Advanced Custom Fields: Repeater Field *  
@@ -21,6 +22,7 @@ Note from Ben on 20170912: each plugin added is a potential time sink, but some 
 - When Last Login
 - WordPress Importer
 - WP Dashboard Notes
+- WP Engine Content Performance
 - WP Smush
 - WPML Multilingual CMS
 - WPML String Translation
