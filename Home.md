@@ -19,7 +19,7 @@ We use
 - Wordpress
 - HTML
 - CSS - Bootstrap 2 (planned upgrade to 3: 17.03.28)
-- Git  
+- Git - use the globallives repo
 
 *App Recommendations: Mac, Sublime Text, MAMP, GitHub App, Filezilla*
 
