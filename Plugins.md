@@ -7,8 +7,7 @@ Note from Ben on 20170912: each plugin added is a potential time sink, but some 
 - Akismet Anti-Spam  
 - Capability Manager Enhanced
 - Google Language Translator  
-- Gravity Forms * (although we have a key we can't login to get support 08/10/18) 
-- Gravity Forms Partial Entries
+- Gravity Forms * (although we have a key we can't login to get support 08/10/18)
 - Kebo
 - Post Types Order
 - Quick Page/Post Redirect Plugin  
