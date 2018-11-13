@@ -1,1 +1,1 @@
-2017 [GlobalLives](http://www.globallives.org)
+2018 [GlobalLives](http://www.globallives.org)
