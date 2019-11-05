@@ -1,1 +1,1 @@
-View [https://docs.google.com/document/d/14OS_zTGIOkg32lriEWtUBxXZf7R4puZpKEsqJP33rxU/edit](https://docs.google.com/document/d/14OS_zTGIOkg32lriEWtUBxXZf7R4puZpKEsqJP33rxU/edit)
+Install the plugins GLP uses: [https://docs.google.com/document/d/14OS_zTGIOkg32lriEWtUBxXZf7R4puZpKEsqJP33rxU/edit](https://docs.google.com/document/d/14OS_zTGIOkg32lriEWtUBxXZf7R4puZpKEsqJP33rxU/edit)
